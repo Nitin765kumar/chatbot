@@ -25,10 +25,9 @@ A simple rule-based chatbot built using Python's if-else statements. It simulate
 ---
 
 ##  File Structure -
-Chatbot/
-|
-|----- chatbot.py   # Main python script for the chatbot
-|
-|----- README.md    # Project documentation
+chatbot/
+│
+├── chatbot.py      # Main Python script for the chatbot
+├── README.md       # Project documentation
 
 
